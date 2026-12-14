@@ -58,6 +58,7 @@ npx skills add thelonekite/wish-driven-engineering
 - 仅当前项目生效：`<项目根目录>/.claude/skills/wish-driven-engineering/`
 
 ```bash
+rm -rf /tmp/wish-driven-engineering ~/.claude/skills/wish-driven-engineering
 git clone --depth 1 https://github.com/thelonekite/wish-driven-engineering.git /tmp/wish-driven-engineering
 mkdir -p ~/.claude/skills
 cp -r /tmp/wish-driven-engineering/skills/wish-driven-engineering ~/.claude/skills/
@@ -66,6 +67,7 @@ cp -r /tmp/wish-driven-engineering/skills/wish-driven-engineering ~/.claude/skil
 Windows PowerShell：
 
 ```powershell
+Remove-Item -Recurse -Force -ErrorAction SilentlyContinue "$env:TEMP\wish-driven-engineering", "$HOME\.claude\skills\wish-driven-engineering"
 git clone --depth 1 https://github.com/thelonekite/wish-driven-engineering.git "$env:TEMP\wish-driven-engineering"
 New-Item -ItemType Directory -Force -Path "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse -Force "$env:TEMP\wish-driven-engineering\skills\wish-driven-engineering" "$HOME\.claude\skills\"
@@ -106,6 +108,7 @@ npx skills add thelonekite/wish-driven-engineering
 macOS / Linux：
 
 ```bash
+rm -rf /tmp/wish-driven-engineering ~/.gemini/config/skills/wish-driven-engineering
 git clone --depth 1 https://github.com/thelonekite/wish-driven-engineering.git /tmp/wish-driven-engineering
 mkdir -p ~/.gemini/config/skills
 cp -r /tmp/wish-driven-engineering/skills/wish-driven-engineering ~/.gemini/config/skills/
@@ -114,6 +117,7 @@ cp -r /tmp/wish-driven-engineering/skills/wish-driven-engineering ~/.gemini/conf
 Windows PowerShell：
 
 ```powershell
+Remove-Item -Recurse -Force -ErrorAction SilentlyContinue "$env:TEMP\wish-driven-engineering", "$HOME\.gemini\config\skills\wish-driven-engineering"
 git clone --depth 1 https://github.com/thelonekite/wish-driven-engineering.git "$env:TEMP\wish-driven-engineering"
 New-Item -ItemType Directory -Force -Path "$HOME\.gemini\config\skills" | Out-Null
 Copy-Item -Recurse -Force "$env:TEMP\wish-driven-engineering\skills\wish-driven-engineering" "$HOME\.gemini\config\skills\"
@@ -123,7 +127,7 @@ Copy-Item -Recurse -Force "$env:TEMP\wish-driven-engineering\skills\wish-driven-
 
 ## 使用方法
 
-- **显式调用**：在对话中输入 `/wish-driven-engineering`，后接你的需求描述。
+- **显式调用**：在 Antigravity 或通过手动、`npx skills` 安装的 Claude Code 中，输入 `/wish-driven-engineering` 后接需求描述；在通过插件市场安装的 Claude Code 中，斜杠命令带插件命名空间，为 `/wish-driven-engineering:wish-driven-engineering`。
 - **自动触发**：直接用自然语言描述新项目、新功能、页面改造或数据库迁移需求，代理会根据 `SKILL.md` 的触发说明按需加载规范，并在第一条回复中说明本次任务的分级与加载清单。
 - **回复确认**：进入需求澄清后，查看需求说明草稿、推荐项和单列的高风险确认项，直接回复“按推荐”或指出修改意见即可冻结需求并转入自主实现。
 - **交付后微调**：试用后对间距、文案或交互细节有调整时直接提出，代理会沿用原分支与任务工作目录快速迭代，无需重走需求澄清。
