@@ -91,18 +91,19 @@ agy plugin install https://github.com/thelonekite/wish-driven-engineering
 agy plugin list
 ```
 
-#### 方式 2：使用通用 Agent Skills CLI 安装
+#### 方式 2：使用通用 Agent Skills CLI 安装（务必加 `--copy`）
 
 ```bash
-npx skills add thelonekite/wish-driven-engineering
+npx skills add thelonekite/wish-driven-engineering --copy
 ```
 
-#### 方式 3：手动安装为全局或项目 Skill
+> **注意**：`npx skills add` 默认会把实体文件放在 `~/.agents/skills/` 下并在 Antigravity 配置目录建软链接。在启用了系统保护边界的 Antigravity 环境中，`read_file` 解析软链接指向 `~/.agents/` 时会被拦截（`Matches hardcoded system protection boundary rule`），导致代理无法读取 `SKILL.md` 和 `references/` 正文。加上 `--copy` 直接写入实体目录即可避免该问题。
 
-将 `skills/wish-driven-engineering` 目录复制到以下任一发现路径：
+#### 方式 3：手动复制为本地实体 Skill
+
+请直接复制实体文件，不要软链到 `~/.agents/skills/`。将 `skills/wish-driven-engineering` 目录复制到以下任一发现路径：
 
 - 全局生效（Antigravity App、CLI、IDE 通用）：`~/.gemini/config/skills/wish-driven-engineering/`
-- 全局跨工具通用路径：`~/.agents/skills/wish-driven-engineering/`
 - 仅当前项目生效（可随项目提交共享给团队）：`<项目根目录>/.agents/skills/wish-driven-engineering/`
 
 macOS / Linux：
