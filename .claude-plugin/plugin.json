@@ -1,0 +1,19 @@
+{
+  "name": "wish-driven-engineering",
+  "description": "高质量许愿式编程工程规范：按任务规模分级执行需求澄清、自主实现、真实全栈验证与独立审阅。",
+  "version": "1.0.0",
+  "author": {
+    "name": "lonekite",
+    "email": "liuk@pm.me"
+  },
+  "homepage": "https://github.com/thelonekite/wish-driven-engineering",
+  "repository": "https://github.com/thelonekite/wish-driven-engineering",
+  "license": "MIT",
+  "keywords": [
+    "wish-driven",
+    "engineering-specs",
+    "code-review",
+    "formal-verification",
+    "agent-skills"
+  ]
+}

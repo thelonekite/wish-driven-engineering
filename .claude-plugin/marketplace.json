@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "wish-driven-engineering",
+  "description": "高质量许愿式编程工程规范插件市场",
+  "owner": {
+    "name": "lonekite",
+    "email": "liuk@pm.me"
+  },
+  "plugins": [
+    {
+      "name": "wish-driven-engineering",
+      "description": "高质量许愿式编程工程规范：按任务规模分级执行需求澄清、自主实现、真实全栈验证与独立审阅。",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

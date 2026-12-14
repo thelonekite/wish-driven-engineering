@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "wish-driven-engineering",
+  "displayName": "Wish-Driven Engineering",
+  "version": "1.0.0",
+  "description": "高质量许愿式编程工程规范：按任务规模分级执行需求澄清、自主实现、真实全栈验证与独立审阅。",
+  "author": {
+    "name": "lonekite",
+    "email": "liuk@pm.me",
+    "url": "https://github.com/thelonekite"
+  },
+  "homepage": "https://github.com/thelonekite/wish-driven-engineering",
+  "repository": "https://github.com/thelonekite/wish-driven-engineering",
+  "license": "MIT",
+  "keywords": [
+    "wish-driven",
+    "engineering-specs",
+    "code-review",
+    "formal-verification",
+    "agent-skills"
+  ],
+  "suggestedPrompts": [
+    "按 wish-driven-engineering 规范帮我实现一个新功能",
+    "按 wish-driven-engineering 规范从零搭建一个新项目",
+    "按 wish-driven-engineering 规范对刚交付的功能做一轮体验微调"
+  ]
+}
