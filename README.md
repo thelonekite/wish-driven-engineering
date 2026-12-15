@@ -47,6 +47,7 @@ wish-driven-engineering/
 #### 方式 2：使用通用 Agent Skills CLI 安装
 
 ```bash
+# 默认仅对当前项目生效；加上 -g 可全局安装
 npx skills add thelonekite/wish-driven-engineering
 ```
 
@@ -94,10 +95,11 @@ agy plugin list
 #### 方式 2：使用通用 Agent Skills CLI 安装（务必加 `--copy`）
 
 ```bash
+# 默认仅对当前项目生效；加上 -g 可全局安装
 npx skills add thelonekite/wish-driven-engineering --copy
 ```
 
-> **注意**：`npx skills add` 默认会把实体文件放在 `~/.agents/skills/` 下并在 Antigravity 配置目录建软链接。在启用了系统保护边界的 Antigravity 环境中，`read_file` 解析软链接指向 `~/.agents/` 时会被拦截（`Matches hardcoded system protection boundary rule`），导致代理无法读取 `SKILL.md` 和 `references/` 正文。加上 `--copy` 直接写入实体目录即可避免该问题。
+> **注意**：`npx skills add` 默认会把实体文件放在 `.agents/skills/`（加 `-g` 全局安装时放在 `~/.agents/skills/`），并在各目标代理目录中建软链接。在启用了系统保护边界的 Antigravity 环境中，全局安装产生的软链接指向 `~/.agents/` 时，`read_file` 解析软链接会被拦截（`Matches hardcoded system protection boundary rule`），导致代理无法读取 `SKILL.md` 和 `references/` 正文。加上 `--copy` 直接写入实体目录即可避免该问题。
 
 #### 方式 3：手动复制为本地实体 Skill
 
